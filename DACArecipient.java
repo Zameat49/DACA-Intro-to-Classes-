@@ -72,7 +72,7 @@ public class DACArecipient
         this.givenName = givenName;
     }
 
-    public void setUcsisNUmber(String ucsisNumber) {
+    public void setUcsisNumber(String ucsisNumber) {
         this.ucsisNumber = ucsisNumber;
     }
 
@@ -99,7 +99,7 @@ public class DACArecipient
     public void setAll(String surname, String givenName, String ucsisNumber, String countryOfOrigin, int birthday, int validFromDate, int expirationDate, char sex) {
         setSurname(surname);
         setGivenname(givenName);
-        setUcsisNUmber(ucsisNumber);
+        setUcsisNumber(ucsisNumber);
         setCountryOfOrigin(countryOfOrigin);
         setBirthday(birthday);
         setValidFromDate(validFromDate);
